@@ -1,0 +1,9 @@
+administer event registration:
+  title: 'Administer Event Registration'
+  description: 'Access the event registration admin listing and configuration pages.'
+  restrict access: true
+
+manage event config:
+  title: 'Manage Event Configuration'
+  description: 'Access and manage event configuration settings.'
+  restrict access: true
